@@ -5,12 +5,12 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       # Point to the folder where action.yml lives
       - uses: ./pre-build           # <── LOCAL!
         with:
           use-java: true
-          java-version: '21'
+          java-version: '25'
           use-docker: false
       - name: print gradle version
         run: ./gradlew --version

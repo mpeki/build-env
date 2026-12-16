@@ -22,3 +22,7 @@ curl -s https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo ba
 act -v                       # verbose output
 act -P ubuntu-latest=ghcr.io/catthehacker/ubuntu:act-latest   # custom runner image
 act -s DOCKER_USER=myuser -s DOCKER_PASSWORD=secret           # inject secrets
+
+## Default toolchain
+
+The action installs Temurin Java 25 by default. Gradle is provided by the checked-out project wrapper. This repository’s wrapper is Gradle 9.9.4, matching the DoD project.
